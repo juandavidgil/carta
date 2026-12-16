@@ -1,21 +1,23 @@
 
 import { Camera } from "lucide-react";
-
+import momento from "../assets/2.jpeg"
+import sonrisa from "../assets/1.jpeg"
+import nosotros from "../assets/nosotros.jpeg"
 const memories = [
   {
-    image: "/images/recuerdo-01.jpg",
+    image: momento,
     title: "Un momento especial",
-    description: "Un recuerdo que siempre quiero conservar."
+    description: "Uno que jamas voy a olvidar"
   },
   {
-    image: "/images/recuerdo-02.jpg",
+    image: sonrisa,
     title: "Una sonrisa tuya",
-    description: "De esas que hacen que todo valga la pena."
+    description: "La que tanto me enamora"
   },
   {
-    image: "/images/recuerdo-03.jpg",
+    image: nosotros,
     title: "Nosotros",
-    description: "Porque nuestros momentos merecen un lugar aquí."
+    description: "A tu lado es mucho mas bonito todo"
   }
 ];
 

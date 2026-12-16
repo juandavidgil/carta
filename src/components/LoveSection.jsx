@@ -1,16 +1,15 @@
 
 import { Heart } from "lucide-react";
-
 const chapters = [
   {
     number: "01",
     title: "Desde que llegaste",
-    text: "No sé en qué momento te convertiste en alguien tan especial para mí. Solo sé que desde que estás en mi vida, hay muchas razones más para sonreír."
+    text: "Soy la persona mas feliz y desde esa noche siempre he tenido una razón para sonreir, ahora eres mi vida entera, te amo."
   },
   {
     number: "02",
     title: "Lo que significas",
-    text: "Quiero que sepas que eres una persona increíble. Me encanta poder compartir momentos contigo, conocerte cada día un poquito más y descubrir todas esas cosas que te hacen única."
+    text: "Decir que eres mi todo y mi mundo se queda muy corto a lo que significas para mi, eres lo mas especial, lo que adoro a morir y por quien ire siempre hasta final sin importar nada."
   },
   {
     number: "03",
@@ -25,9 +24,9 @@ function LoveSection() {
       <div className="section-heading">
         <span className="eyebrow">UN POQUITO DE MI CORAZÓN</span>
         <h2>Hay tanto que quiero decirte</h2>
-        <p>
+      {/*   <p>
           Algunas cosas merecen ser leídas despacio.
-        </p>
+        </p> */}
       </div>
 
       <div className="chapters">

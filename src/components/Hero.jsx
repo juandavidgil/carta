@@ -23,9 +23,9 @@ function Hero() {
         </h1>
 
         <p>
-          Hay sentimientos que no caben en un mensaje,
-          recuerdos que merecen ser guardados y personas
-          que hacen que todo sea más bonito.
+          Antes de, recuerda siempre que eres mi todo,
+          la mujer de mi vida y como te he dicho siempre 
+          a la que quiero amar por siempre.
         </p>
 
         <a href="#sentimientos" className="primary-button">

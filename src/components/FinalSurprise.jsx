@@ -44,8 +44,8 @@ function FinalSurprise() {
             <h3>Laura Nicole...</h3>
 
             <p>
-              Si pudiera volver a comenzar esta historia,
-              volvería a elegir conocerte.
+              Si pudiera volver al comienzo de nuestro amor,
+              volvería sin pensarlo.
               <br /><br />
               Gracias por existir, por ser tú y por
               permitirme compartir esta parte de mi vida
@@ -55,7 +55,7 @@ function FinalSurprise() {
               que sí sé: quiero seguir creando recuerdos
               bonitos a tu lado.
               <br /><br />
-              <strong>Te amo. ❤️</strong>
+              <strong>Te amo amor de mi vida. ❤️</strong>
             </p>
           </div>
         )}

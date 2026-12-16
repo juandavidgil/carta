@@ -52,14 +52,14 @@ function App() {
         <Hero />
         <LoveSection />
         <Memories />
-        <AudioSection />
+      {/*   <AudioSection /> */}
         <SecretMessages />
         <FinalSurprise />
       </main>
 
       <footer className="footer">
-        <p>Hecho con amor, especialmente para Laura Nicole.</p>
-        <span>Siempre tú. ❤️</span>
+        <p></p>
+        <span>TODA LA VIDA VOY A AMARTE. ❤️</span>
       </footer>
 
     </div>

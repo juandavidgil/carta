@@ -9,7 +9,7 @@ const messages = [
   },
   {
     title: "Ábreme cuando tengas un mal día",
-    message: "Respira, mi niña. No todos los días tienen que ser perfectos. Quiero que recuerdes lo valiosa que eres y que siempre mereces cosas bonitas."
+    message: "Respira, mi princesa. No todos los días tienen que ser perfectos. Quiero que recuerdes lo valiosa que eres y que siempre mereces cosas bonitas."
   },
   {
     title: "Ábreme cuando quieras sonreír",

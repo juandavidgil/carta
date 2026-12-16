@@ -6,7 +6,7 @@ function Navbar({ musicPlaying, toggleMusic }) {
     { label: "Inicio", href: "#inicio" },
     { label: "Mis sentimientos", href: "#sentimientos" },
     { label: "Recuerdos", href: "#recuerdos" },
-    { label: "Mi voz", href: "#voz" },
+/*     { label: "Mi voz", href: "#voz" }, */
     { label: "Mensajes", href: "#mensajes" },
   ];
 
@@ -14,7 +14,7 @@ function Navbar({ musicPlaying, toggleMusic }) {
     <header className="navbar">
       <a href="#inicio" className="brand">
         <Heart size={19} fill="currentColor" />
-        <span>Para ti</span>
+        <span>Te amo con todo mi ser corazón</span>
       </a>
 
       <nav className="nav-links">
@@ -25,14 +25,14 @@ function Navbar({ musicPlaying, toggleMusic }) {
         ))}
       </nav>
 
-      <button
+{/*       <button
         className="music-button"
         onClick={toggleMusic}
         aria-label={musicPlaying ? "Pausar música" : "Reproducir música"}
       >
         {musicPlaying ? <Music2 size={18} /> : <Music size={18} />}
         <span>{musicPlaying ? "Pausar" : "Música"}</span>
-      </button>
+      </button> */}
     </header>
   );
 }
